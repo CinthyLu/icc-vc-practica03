@@ -1,0 +1,301 @@
+id,archivo_origen,fruta,etiquetas,tipo,split,calidad,regiones
+001,banano_fresca_C_2026-11-08_001.jpg,banano,"banano, mandarina",real,train,conservar,2
+002,banano_fresca_C_2026-11-08_002.jpg,banano,"banano, mandarina",real,train,conservar,1
+003,banano_fresca_C_2026-11-08_003.jpg,banano,"banano, mandarina",real,train,conservar,3
+004,banano_fresca_C_2026-11-08_004.jpg,banano,"banano, piña",real,train,conservar,2
+005,banano_fresca_C_2026-11-08_005.jpg,banano,"banano, piña",real,train,conservar,2
+006,banano_madura_S_2026-11-10_001.jpg,banano,banano,real,train,corregir luz,1
+007,banano_madura_S_2026-11-10_002.jpg,banano,banano,real,train,corregir luz,1
+008,banano_madura_S_2026-11-10_003.jpg,banano,banano,real,train,corregir luz,1
+009,banano_madura_S_2026-11-10_004.jpg,banano,banano,real,train,conservar,1
+010,banano_madura_S_2026-11-10_005.jpg,banano,banano,real,test,conservar,1
+011,banano_madura_S_2026-11-10_006.jpg,banano,banano,real,train,conservar,1
+012,banano_madura_S_2026-11-10_007.jpg,banano,banano,real,train,conservar,1
+013,banano_madura_S_2026-11-10_008.jpg,banano,banano,real,test,conservar,2
+014,banano_madura_S_2026-11-10_009.jpg,banano,banano,real,train,conservar,1
+015,banano_madura_S_2026-11-17_001.jpg,banano,banano,real,val,conservar,1
+016,banano_madura_S_2026-11-17_002.jpg,banano,banano,real,train,conservar,1
+017,banano_madura_S_2026-11-17_003.jpg,banano,banano,real,train,conservar,1
+018,banano_madura_S_2026-11-17_004.jpg,banano,banano,real,train,conservar,1
+019,banano_madura_S_2026-11-17_005.jpg,banano,banano,real,train,conservar,1
+020,banano_madura_S_2026-11-17_006.jpg,banano,banano,real,val,conservar,1
+021,banano_madura_S_2026-11-17_007.jpg,banano,banano,real,test,conservar,1
+022,banano_madura_S_2026-11-17_008.jpg,banano,banano,real,test,conservar,1
+023,banano_madura_S_2026-11-17_009.jpg,banano,banano,real,train,conservar,1
+024,banano_madura_S_2026-11-17_010.jpg,banano,banano,real,val,conservar,1
+025,mango_fresca_C_2026-11-08_001.jpg,mango,"mango, tuna, mandarina, limón",real,train,conservar,1
+026,mango_fresca_C_2026-11-08_002.jpg,mango,mango,real,val,conservar,4
+027,mango_fresca_C_2026-11-08_003.jpg,mango,mango,real,train,conservar,2
+028,mango_fresca_S_2026-11-17_001.jpg,mango,"mango, naranja",real,train,conservar,3
+029,mango_fresca_S_2026-11-17_002.jpg,mango,"mango, naranja",real,train,conservar,3
+030,mango_fresca_S_2026-11-17_003.jpg,mango,"mango, naranja",real,train,conservar,3
+031,mango_fresca_S_2026-11-17_004.jpg,mango,"mango, naranja",real,train,conservar,3
+032,mango_fresca_S_2026-11-17_005.jpg,mango,"mango, naranja",real,train,conservar,3
+033,mango_fresca_S_2026-11-17_006.jpg,mango,"mango, naranja",real,train,conservar,3
+034,mango_fresca_S_2026-11-17_007.jpg,mango,"mango, naranja",real,train,conservar,3
+035,mango_fresca_S_2026-11-17_008.jpg,mango,"mango, naranja",real,train,conservar,5
+036,mango_fresca_S_2026-11-17_009.jpg,mango,"mango, naranja",real,train,conservar,5
+037,mango_madura_D_2026-11-10_001.jpg,mango,mango,real,test,conservar,1
+038,mango_madura_D_2026-11-10_002.jpg,mango,mango,real,val,conservar,1
+039,mango_madura_D_2026-11-10_003.jpg,mango,"mango, banano",real,train,conservar,2
+040,mango_madura_D_2026-11-10_004.jpg,mango,"mango, banano",real,val,conservar,2
+041,mango_madura_D_2026-11-10_005.jpg,mango,"mango, banano",real,train,conservar,2
+042,mango_madura_D_2026-11-10_006.jpg,mango,"mango, banano",real,train,conservar,2
+043,mango_madura_D_2026-11-10_007.jpg,mango,"mango, naranja",real,train,conservar,2
+044,mango_madura_D_2026-11-10_008.jpg,mango,"mango, naranja",real,train,conservar,2
+045,mango_madura_D_2026-11-10_009.jpg,mango,"mango, naranja",real,test,conservar,2
+046,mango_madura_D_2026-11-10_010.jpg,mango,"mango, naranja",real,train,conservar,3
+047,mango_madura_D_2026-11-10_011.jpg,mango,"mango, naranja",real,val,corregir luz,3
+048,mango_madura_D_2026-11-10_012.jpg,mango,"mango, naranja",real,test,corregir luz,4
+049,mango_madura_D_2026-11-10_013.jpg,mango,"mango, naranja",real,train,corregir luz,4
+050,mango_madura_D_2026-11-10_014.jpg,mango,"mango, naranja",real,train,corregir luz,4
+051,mango_madura_D_2026-11-10_015.jpg,mango,mango,real,train,conservar,2
+052,mango_madura_D_2026-11-10_016.jpg,mango,mango,real,train,corregir luz,1
+053,mango_madura_D_2026-11-10_017.jpg,mango,mango,real,train,corregir luz,1
+054,mango_madura_D_2026-11-10_018.jpg,mango,mango,real,train,corregir luz,1
+055,mango_madura_D_2026-11-10_019.jpg,mango,mango,real,train,corregir luz,1
+056,mango_madura_D_2026-11-10_020.jpg,mango,"mango, banano",real,train,corregir luz,4
+057,mango_madura_D_2026-11-10_021.jpg,mango,"mango, banano",real,train,conservar,3
+058,mango_madura_D_2026-11-10_022.jpg,mango,"mango, banano",real,train,corregir luz,4
+059,mango_madura_D_2026-11-10_023.jpg,mango,"mango, banano",real,test,corregir luz,4
+060,mango_madura_D_2026-11-10_024.jpg,mango,"mango, banano",real,train,corregir luz,4
+061,mango_madura_D_2026-11-10_025.jpg,mango,"mango, banano",real,train,corregir luz,4
+062,mango_madura_D_2026-11-10_026.jpg,mango,"mango, banano",real,train,corregir luz,4
+063,mango_madura_D_2026-11-10_027.jpg,mango,"mango, banano",real,train,corregir luz,4
+064,mango_madura_D_2026-11-10_028.jpg,mango,"mango, banano",real,train,corregir luz,4
+065,mango_madura_D_2026-11-10_029.jpg,mango,mango,real,test,corregir luz,1
+066,mango_madura_D_2026-11-10_030.jpg,mango,mango,real,test,corregir luz,1
+067,mango_madura_D_2026-11-10_031.jpg,mango,mango,real,train,corregir luz,3
+068,mango_madura_D_2026-11-10_032.jpg,mango,mango,real,test,corregir luz,1
+069,mango_madura_D_2026-11-10_033.jpg,mango,mango,real,train,corregir luz,1
+070,mango_madura_D_2026-11-10_034.jpg,mango,mango,real,val,conservar,1
+071,mango_madura_D_2026-11-10_035.jpg,mango,mango,real,test,conservar,1
+072,mango_madura_D_2026-11-10_036.jpg,mango,mango,real,train,conservar,1
+073,mango_madura_D_2026-11-10_037.jpg,mango,mango,real,val,conservar,1
+074,mango_madura_D_2026-11-10_038.jpg,mango,mango,real,train,conservar,1
+075,mango_madura_D_2026-11-10_041.jpg,mango,"mango, banano",real,train,conservar,2
+076,mango_madura_D_2026-11-10_042.jpg,mango,"mango, banano",real,train,conservar,1
+077,mango_madura_D_2026-11-10_043.jpg,mango,"mango, banano",real,train,conservar,1
+078,mango_madura_D_2026-11-10_044.jpg,mango,"mango, banano",real,val,conservar,1
+079,mango_madura_D_2026-11-10_045.jpg,mango,"mango, banano",real,train,conservar,1
+080,mango_madura_D_2026-11-10_046.jpg,mango,"mango, banano",real,train,conservar,1
+081,mango_madura_D_2026-11-10_047.jpg,mango,"mango, banano",real,val,conservar,1
+082,mango_madura_D_2026-11-10_048.jpg,mango,"mango, banano",real,val,conservar,1
+083,mango_madura_D_2026-11-10_049.jpg,mango,mango,real,train,conservar,1
+084,mango_madura_D_2026-11-10_050.jpg,mango,mango,real,test,conservar,2
+085,mango_madura_D_2026-11-10_051.jpg,mango,mango,real,train,conservar,2
+086,mango_madura_D_2026-11-10_052.jpg,mango,mango,real,train,conservar,2
+087,mango_madura_S_2026-11-17_001.jpg,mango,"mango, naranja",real,train,conservar,4
+088,mango_madura_S_2026-11-17_002.jpg,mango,"mango, naranja",real,test,conservar,4
+089,manzana_fresca_C_2026-11-08_003.jpg,manzana,manzana,real,test,conservar,2
+090,manzana_fresca_C_2026-11-08_004.jpg,manzana,manzana,real,train,conservar,2
+091,manzana_fresca_C_2026-11-08_005.jpg,manzana,"manzana, kiwi",real,train,conservar,3
+092,manzana_fresca_C_2026-11-08_006.jpg,manzana,manzana,real,train,conservar,3
+093,manzana_fresca_C_2026-11-08_007.jpg,manzana,manzana,real,train,conservar,2
+094,manzana_fresca_C_2026-11-08_008.jpg,manzana,manzana,real,train,conservar,1
+095,manzana_fresca_C_2026-11-08_009.jpg,manzana,manzana,real,train,conservar,1
+096,manzana_fresca_C_2026-11-08_010.jpg,manzana,manzana,real,train,conservar,4
+097,manzana_fresca_C_2026-11-08_011.jpg,manzana,manzana,real,train,conservar,2
+098,manzana_fresca_C_2026-11-08_012.jpg,manzana,manzana,real,train,conservar,5
+099,manzana_fresca_C_2026-11-08_013.jpg,manzana,manzana,real,train,conservar,4
+100,manzana_fresca_C_2026-11-08_014.jpg,manzana,manzana,real,train,conservar,3
+101,manzana_fresca_C_2026-11-08_015.jpg,manzana,manzana,real,train,conservar,2
+102,manzana_fresca_C_2026-11-08_016.jpg,manzana,manzana,real,train,conservar,5
+103,manzana_fresca_C_2026-11-08_017.jpg,manzana,manzana,real,val,conservar,2
+104,manzana_fresca_C_2026-11-08_018.jpg,manzana,manzana,real,test,conservar,3
+105,manzana_fresca_S_2026-11-17_001.jpg,manzana,manzana,real,train,corregir luz,3
+106,manzana_fresca_S_2026-11-17_002.jpg,manzana,manzana,real,val,corregir luz,3
+107,manzana_fresca_S_2026-11-17_003.jpg,manzana,manzana,real,train,corregir luz,3
+108,manzana_fresca_S_2026-11-17_004.jpg,manzana,manzana,real,train,corregir luz,3
+109,manzana_fresca_S_2026-11-17_005.jpg,manzana,manzana,real,train,corregir luz,3
+110,manzana_fresca_S_2026-11-17_006.jpg,manzana,"manzana, banano",real,val,corregir luz,3
+111,manzana_fresca_S_2026-11-17_007.jpg,manzana,"manzana, banano",real,test,conservar,4
+112,manzana_fresca_S_2026-11-17_008.jpg,manzana,"manzana, banano",real,train,conservar,4
+113,manzanaverde_fresca_S_2026-11-17_001.jpg,manzana,manzana,real,test,conservar,4
+114,manzanaverde_fresca_S_2026-11-17_002.jpg,manzana,manzana,real,train,conservar,4
+115,manzanaverde_fresca_S_2026-11-17_003.jpg,manzana,manzana,real,val,corregir luz,2
+116,manzanaverde_fresca_S_2026-11-17_004.jpg,manzana,manzana,real,train,conservar,3
+117,banano_fresca_C_2026-11-08_001.jpg,banano,"banano, mandarina",aumentada,train,conservar,2
+118,banano_fresca_C_2026-11-08_002.jpg,banano,"banano, mandarina",aumentada,train,conservar,1
+119,banano_fresca_C_2026-11-08_003.jpg,banano,"banano, mandarina",aumentada,train,conservar,2
+120,banano_fresca_C_2026-11-08_004.jpg,banano,"banano, piña",aumentada,train,conservar,3
+121,banano_fresca_C_2026-11-08_005.jpg,banano,"banano, piña",aumentada,train,conservar,2
+122,banano_madura_S_2026-11-10_001.jpg,banano,banano,aumentada,train,corregir luz,1
+123,banano_madura_S_2026-11-10_002.jpg,banano,banano,aumentada,train,corregir luz,1
+124,banano_madura_S_2026-11-10_003.jpg,banano,banano,aumentada,train,corregir luz,1
+125,banano_madura_S_2026-11-10_004.jpg,banano,banano,aumentada,train,conservar,1
+126,banano_madura_S_2026-11-10_006.jpg,banano,banano,aumentada,train,conservar,1
+127,banano_madura_S_2026-11-10_007.jpg,banano,banano,aumentada,train,conservar,1
+128,banano_madura_S_2026-11-10_009.jpg,banano,banano,aumentada,train,conservar,1
+129,banano_madura_S_2026-11-17_002.jpg,banano,banano,aumentada,train,conservar,1
+130,banano_madura_S_2026-11-17_003.jpg,banano,banano,aumentada,train,conservar,1
+131,banano_madura_S_2026-11-17_004.jpg,banano,banano,aumentada,train,conservar,1
+132,banano_madura_S_2026-11-17_005.jpg,banano,banano,aumentada,train,conservar,1
+133,banano_madura_S_2026-11-17_009.jpg,banano,banano,aumentada,train,conservar,1
+134,banano_fresca_C_2026-11-08_001.jpg,banano,"banano, mandarina",aumentada,train,conservar,1
+135,banano_fresca_C_2026-11-08_002.jpg,banano,"banano, mandarina",aumentada,train,conservar,1
+136,banano_fresca_C_2026-11-08_003.jpg,banano,"banano, mandarina",aumentada,train,conservar,3
+137,banano_fresca_C_2026-11-08_004.jpg,banano,"banano, piña",aumentada,train,conservar,3
+138,banano_fresca_C_2026-11-08_005.jpg,banano,"banano, piña",aumentada,train,conservar,3
+139,banano_madura_S_2026-11-10_001.jpg,banano,banano,aumentada,train,corregir luz,1
+140,banano_madura_S_2026-11-10_002.jpg,banano,banano,aumentada,train,corregir luz,1
+141,banano_madura_S_2026-11-10_003.jpg,banano,banano,aumentada,train,corregir luz,1
+142,banano_madura_S_2026-11-10_004.jpg,banano,banano,aumentada,train,conservar,3
+143,banano_madura_S_2026-11-10_006.jpg,banano,banano,aumentada,train,conservar,2
+144,banano_madura_S_2026-11-10_007.jpg,banano,banano,aumentada,train,conservar,1
+145,banano_madura_S_2026-11-10_009.jpg,banano,banano,aumentada,train,conservar,1
+146,banano_madura_S_2026-11-17_002.jpg,banano,banano,aumentada,train,conservar,1
+147,banano_madura_S_2026-11-17_003.jpg,banano,banano,aumentada,train,conservar,1
+148,banano_madura_S_2026-11-17_004.jpg,banano,banano,aumentada,train,conservar,1
+149,banano_madura_S_2026-11-17_005.jpg,banano,banano,aumentada,train,conservar,1
+150,banano_madura_S_2026-11-17_009.jpg,banano,banano,aumentada,train,conservar,1
+151,banano_fresca_C_2026-11-08_001.jpg,banano,"banano, mandarina",aumentada,train,conservar,3
+152,banano_fresca_C_2026-11-08_002.jpg,banano,"banano, mandarina",aumentada,train,conservar,1
+153,banano_fresca_C_2026-11-08_003.jpg,banano,"banano, mandarina",aumentada,train,conservar,3
+154,banano_fresca_C_2026-11-08_004.jpg,banano,"banano, piña",aumentada,train,conservar,2
+155,banano_fresca_C_2026-11-08_005.jpg,banano,"banano, piña",aumentada,train,conservar,3
+156,banano_madura_S_2026-11-10_001.jpg,banano,banano,aumentada,train,corregir luz,1
+157,banano_madura_S_2026-11-10_002.jpg,banano,banano,aumentada,train,corregir luz,1
+158,banano_madura_S_2026-11-10_003.jpg,banano,banano,aumentada,train,corregir luz,1
+159,banano_madura_S_2026-11-10_004.jpg,banano,banano,aumentada,train,conservar,3
+160,banano_madura_S_2026-11-10_006.jpg,banano,banano,aumentada,train,conservar,1
+161,banano_madura_S_2026-11-10_007.jpg,banano,banano,aumentada,train,conservar,1
+162,banano_madura_S_2026-11-10_009.jpg,banano,banano,aumentada,train,conservar,1
+163,banano_madura_S_2026-11-17_002.jpg,banano,banano,aumentada,train,conservar,1
+164,banano_madura_S_2026-11-17_003.jpg,banano,banano,aumentada,train,conservar,1
+165,banano_madura_S_2026-11-17_004.jpg,banano,banano,aumentada,train,conservar,1
+166,banano_madura_S_2026-11-17_005.jpg,banano,banano,aumentada,train,conservar,1
+167,banano_madura_S_2026-11-17_009.jpg,banano,banano,aumentada,train,conservar,1
+168,banano_fresca_C_2026-11-08_001.jpg,banano,"banano, mandarina",aumentada,train,conservar,1
+169,banano_fresca_C_2026-11-08_002.jpg,banano,"banano, mandarina",aumentada,train,conservar,1
+170,banano_fresca_C_2026-11-08_003.jpg,banano,"banano, mandarina",aumentada,train,conservar,2
+171,banano_fresca_C_2026-11-08_004.jpg,banano,"banano, piña",aumentada,train,conservar,2
+172,banano_fresca_C_2026-11-08_005.jpg,banano,"banano, piña",aumentada,train,conservar,3
+173,banano_madura_S_2026-11-10_001.jpg,banano,banano,aumentada,train,corregir luz,1
+174,banano_madura_S_2026-11-10_002.jpg,banano,banano,aumentada,train,corregir luz,1
+175,banano_madura_S_2026-11-10_003.jpg,banano,banano,aumentada,train,corregir luz,1
+176,banano_madura_S_2026-11-10_004.jpg,banano,banano,aumentada,train,conservar,3
+177,banano_madura_S_2026-11-10_006.jpg,banano,banano,aumentada,train,conservar,2
+178,banano_madura_S_2026-11-10_007.jpg,banano,banano,aumentada,train,conservar,1
+179,banano_madura_S_2026-11-10_009.jpg,banano,banano,aumentada,train,conservar,1
+180,banano_madura_S_2026-11-17_002.jpg,banano,banano,aumentada,train,conservar,1
+181,banano_madura_S_2026-11-17_003.jpg,banano,banano,aumentada,train,conservar,1
+182,banano_madura_S_2026-11-17_004.jpg,banano,banano,aumentada,train,conservar,1
+183,banano_madura_S_2026-11-17_005.jpg,banano,banano,aumentada,train,conservar,1
+184,banano_madura_S_2026-11-17_009.jpg,banano,banano,aumentada,train,conservar,1
+185,banano_fresca_C_2026-11-08_001.jpg,banano,"banano, mandarina",aumentada,train,conservar,1
+186,banano_fresca_C_2026-11-08_002.jpg,banano,"banano, mandarina",aumentada,train,conservar,1
+187,banano_fresca_C_2026-11-08_003.jpg,banano,"banano, mandarina",aumentada,train,conservar,3
+188,banano_fresca_C_2026-11-08_004.jpg,banano,"banano, piña",aumentada,train,conservar,2
+189,banano_fresca_C_2026-11-08_005.jpg,banano,"banano, piña",aumentada,train,conservar,2
+190,banano_madura_S_2026-11-10_001.jpg,banano,banano,aumentada,train,corregir luz,1
+191,banano_madura_S_2026-11-10_002.jpg,banano,banano,aumentada,train,corregir luz,1
+192,banano_madura_S_2026-11-10_003.jpg,banano,banano,aumentada,train,corregir luz,1
+193,mango_fresca_C_2026-11-08_001.jpg,mango,"mango, tuna, mandarina, limón",aumentada,train,conservar,2
+194,mango_fresca_C_2026-11-08_003.jpg,mango,mango,aumentada,train,conservar,4
+195,mango_fresca_S_2026-11-17_001.jpg,mango,"mango, naranja",aumentada,train,conservar,3
+196,mango_fresca_S_2026-11-17_002.jpg,mango,"mango, naranja",aumentada,train,conservar,3
+197,mango_fresca_S_2026-11-17_003.jpg,mango,"mango, naranja",aumentada,train,conservar,3
+198,mango_fresca_S_2026-11-17_004.jpg,mango,"mango, naranja",aumentada,train,conservar,3
+199,mango_fresca_S_2026-11-17_005.jpg,mango,"mango, naranja",aumentada,train,conservar,4
+200,mango_fresca_S_2026-11-17_006.jpg,mango,"mango, naranja",aumentada,train,conservar,4
+201,mango_fresca_S_2026-11-17_007.jpg,mango,"mango, naranja",aumentada,train,conservar,3
+202,mango_fresca_S_2026-11-17_008.jpg,mango,"mango, naranja",aumentada,train,conservar,4
+203,mango_fresca_S_2026-11-17_009.jpg,mango,"mango, naranja",aumentada,train,conservar,5
+204,mango_madura_D_2026-11-10_003.jpg,mango,"mango, banano",aumentada,train,conservar,2
+205,mango_madura_D_2026-11-10_005.jpg,mango,"mango, banano",aumentada,train,conservar,2
+206,mango_madura_D_2026-11-10_006.jpg,mango,"mango, banano",aumentada,train,conservar,2
+207,mango_madura_D_2026-11-10_007.jpg,mango,"mango, naranja",aumentada,train,conservar,3
+208,mango_madura_D_2026-11-10_008.jpg,mango,"mango, naranja",aumentada,train,conservar,2
+209,mango_madura_D_2026-11-10_010.jpg,mango,"mango, naranja",aumentada,train,conservar,3
+210,mango_madura_D_2026-11-10_013.jpg,mango,"mango, naranja",aumentada,train,corregir luz,4
+211,mango_madura_D_2026-11-10_014.jpg,mango,"mango, naranja",aumentada,train,corregir luz,3
+212,mango_madura_D_2026-11-10_015.jpg,mango,mango,aumentada,train,conservar,2
+213,mango_madura_D_2026-11-10_016.jpg,mango,mango,aumentada,train,corregir luz,1
+214,mango_madura_D_2026-11-10_017.jpg,mango,mango,aumentada,train,corregir luz,1
+215,mango_madura_D_2026-11-10_018.jpg,mango,mango,aumentada,train,corregir luz,1
+216,mango_madura_D_2026-11-10_019.jpg,mango,mango,aumentada,train,corregir luz,1
+217,mango_madura_D_2026-11-10_020.jpg,mango,"mango, banano",aumentada,train,corregir luz,4
+218,mango_madura_D_2026-11-10_021.jpg,mango,"mango, banano",aumentada,train,conservar,2
+219,mango_madura_D_2026-11-10_022.jpg,mango,"mango, banano",aumentada,train,corregir luz,4
+220,mango_madura_D_2026-11-10_024.jpg,mango,"mango, banano",aumentada,train,corregir luz,4
+221,mango_madura_D_2026-11-10_025.jpg,mango,"mango, banano",aumentada,train,corregir luz,4
+222,mango_madura_D_2026-11-10_026.jpg,mango,"mango, banano",aumentada,train,corregir luz,4
+223,mango_madura_D_2026-11-10_027.jpg,mango,"mango, banano",aumentada,train,corregir luz,3
+224,mango_madura_D_2026-11-10_028.jpg,mango,"mango, banano",aumentada,train,corregir luz,4
+225,mango_madura_D_2026-11-10_031.jpg,mango,mango,aumentada,train,corregir luz,1
+226,mango_madura_D_2026-11-10_033.jpg,mango,mango,aumentada,train,corregir luz,1
+227,mango_madura_D_2026-11-10_036.jpg,mango,mango,aumentada,train,conservar,1
+228,mango_madura_D_2026-11-10_038.jpg,mango,mango,aumentada,train,conservar,1
+229,manzana_fresca_C_2026-11-08_004.jpg,manzana,manzana,aumentada,train,conservar,2
+230,manzana_fresca_C_2026-11-08_005.jpg,manzana,"manzana, kiwi",aumentada,train,conservar,3
+231,manzana_fresca_C_2026-11-08_006.jpg,manzana,manzana,aumentada,train,conservar,3
+232,manzana_fresca_C_2026-11-08_007.jpg,manzana,manzana,aumentada,train,conservar,1
+233,manzana_fresca_C_2026-11-08_008.jpg,manzana,manzana,aumentada,train,conservar,1
+234,manzana_fresca_C_2026-11-08_009.jpg,manzana,manzana,aumentada,train,conservar,1
+235,manzana_fresca_C_2026-11-08_010.jpg,manzana,manzana,aumentada,train,conservar,3
+236,manzana_fresca_C_2026-11-08_011.jpg,manzana,manzana,aumentada,train,conservar,2
+237,manzana_fresca_C_2026-11-08_012.jpg,manzana,manzana,aumentada,train,conservar,4
+238,manzana_fresca_C_2026-11-08_013.jpg,manzana,manzana,aumentada,train,conservar,4
+239,manzana_fresca_C_2026-11-08_014.jpg,manzana,manzana,aumentada,train,conservar,3
+240,manzana_fresca_C_2026-11-08_015.jpg,manzana,manzana,aumentada,train,conservar,2
+241,manzana_fresca_C_2026-11-08_016.jpg,manzana,manzana,aumentada,train,conservar,5
+242,manzana_fresca_S_2026-11-17_001.jpg,manzana,manzana,aumentada,train,corregir luz,3
+243,manzana_fresca_S_2026-11-17_003.jpg,manzana,manzana,aumentada,train,corregir luz,3
+244,manzana_fresca_S_2026-11-17_004.jpg,manzana,manzana,aumentada,train,corregir luz,3
+245,manzana_fresca_S_2026-11-17_005.jpg,manzana,manzana,aumentada,train,corregir luz,3
+246,manzana_fresca_S_2026-11-17_008.jpg,manzana,"manzana, banano",aumentada,train,conservar,3
+247,manzanaverde_fresca_S_2026-11-17_002.jpg,manzana,manzana,aumentada,train,conservar,4
+248,manzanaverde_fresca_S_2026-11-17_004.jpg,manzana,manzana,aumentada,train,conservar,3
+249,manzana_fresca_C_2026-11-08_004.jpg,manzana,manzana,aumentada,train,conservar,2
+250,manzana_fresca_C_2026-11-08_005.jpg,manzana,"manzana, kiwi",aumentada,train,conservar,5
+251,manzana_fresca_C_2026-11-08_006.jpg,manzana,manzana,aumentada,train,conservar,3
+252,manzana_fresca_C_2026-11-08_007.jpg,manzana,manzana,aumentada,train,conservar,1
+253,manzana_fresca_C_2026-11-08_008.jpg,manzana,manzana,aumentada,train,conservar,1
+254,manzana_fresca_C_2026-11-08_009.jpg,manzana,manzana,aumentada,train,conservar,1
+255,manzana_fresca_C_2026-11-08_010.jpg,manzana,manzana,aumentada,train,conservar,5
+256,manzana_fresca_C_2026-11-08_011.jpg,manzana,manzana,aumentada,train,conservar,1
+257,manzana_fresca_C_2026-11-08_012.jpg,manzana,manzana,aumentada,train,conservar,2
+258,manzana_fresca_C_2026-11-08_013.jpg,manzana,manzana,aumentada,train,conservar,5
+259,manzana_fresca_C_2026-11-08_014.jpg,manzana,manzana,aumentada,train,conservar,3
+260,manzana_fresca_C_2026-11-08_015.jpg,manzana,manzana,aumentada,train,conservar,1
+261,manzana_fresca_C_2026-11-08_016.jpg,manzana,manzana,aumentada,train,conservar,5
+262,manzana_fresca_S_2026-11-17_001.jpg,manzana,manzana,aumentada,train,corregir luz,3
+263,manzana_fresca_S_2026-11-17_003.jpg,manzana,manzana,aumentada,train,corregir luz,3
+264,manzana_fresca_S_2026-11-17_004.jpg,manzana,manzana,aumentada,train,corregir luz,3
+265,manzana_fresca_S_2026-11-17_005.jpg,manzana,manzana,aumentada,train,corregir luz,3
+266,manzana_fresca_S_2026-11-17_008.jpg,manzana,"manzana, banano",aumentada,train,conservar,4
+267,manzanaverde_fresca_S_2026-11-17_002.jpg,manzana,manzana,aumentada,train,conservar,4
+268,manzanaverde_fresca_S_2026-11-17_004.jpg,manzana,manzana,aumentada,train,conservar,3
+269,manzana_fresca_C_2026-11-08_004.jpg,manzana,manzana,aumentada,train,conservar,2
+270,manzana_fresca_C_2026-11-08_005.jpg,manzana,"manzana, kiwi",aumentada,train,conservar,4
+271,manzana_fresca_C_2026-11-08_006.jpg,manzana,manzana,aumentada,train,conservar,3
+272,manzana_fresca_C_2026-11-08_007.jpg,manzana,manzana,aumentada,train,conservar,1
+273,manzana_fresca_C_2026-11-08_008.jpg,manzana,manzana,aumentada,train,conservar,1
+274,manzana_fresca_C_2026-11-08_009.jpg,manzana,manzana,aumentada,train,conservar,1
+275,manzana_fresca_C_2026-11-08_010.jpg,manzana,manzana,aumentada,train,conservar,3
+276,manzana_fresca_C_2026-11-08_011.jpg,manzana,manzana,aumentada,train,conservar,2
+277,manzana_fresca_C_2026-11-08_012.jpg,manzana,manzana,aumentada,train,conservar,3
+278,manzana_fresca_C_2026-11-08_013.jpg,manzana,manzana,aumentada,train,conservar,7
+279,manzana_fresca_C_2026-11-08_014.jpg,manzana,manzana,aumentada,train,conservar,3
+280,manzana_fresca_C_2026-11-08_015.jpg,manzana,manzana,aumentada,train,conservar,2
+281,manzana_fresca_C_2026-11-08_016.jpg,manzana,manzana,aumentada,train,conservar,5
+282,manzana_fresca_S_2026-11-17_001.jpg,manzana,manzana,aumentada,train,corregir luz,2
+283,manzana_fresca_S_2026-11-17_003.jpg,manzana,manzana,aumentada,train,corregir luz,3
+284,manzana_fresca_S_2026-11-17_004.jpg,manzana,manzana,aumentada,train,corregir luz,3
+285,manzana_fresca_S_2026-11-17_005.jpg,manzana,manzana,aumentada,train,corregir luz,3
+286,manzana_fresca_S_2026-11-17_008.jpg,manzana,"manzana, banano",aumentada,train,conservar,4
+287,manzanaverde_fresca_S_2026-11-17_002.jpg,manzana,manzana,aumentada,train,conservar,4
+288,manzanaverde_fresca_S_2026-11-17_004.jpg,manzana,manzana,aumentada,train,conservar,3
+289,manzana_fresca_C_2026-11-08_004.jpg,manzana,manzana,aumentada,train,conservar,2
+290,manzana_fresca_C_2026-11-08_005.jpg,manzana,"manzana, kiwi",aumentada,train,conservar,3
+291,manzana_fresca_C_2026-11-08_006.jpg,manzana,manzana,aumentada,train,conservar,3
+292,manzana_fresca_C_2026-11-08_007.jpg,manzana,manzana,aumentada,train,conservar,1
+293,manzana_fresca_C_2026-11-08_008.jpg,manzana,manzana,aumentada,train,conservar,1
+294,manzana_fresca_C_2026-11-08_009.jpg,manzana,manzana,aumentada,train,conservar,1
+295,manzana_fresca_C_2026-11-08_010.jpg,manzana,manzana,aumentada,train,conservar,3
+296,manzana_fresca_C_2026-11-08_011.jpg,manzana,manzana,aumentada,train,conservar,2
+297,manzana_fresca_C_2026-11-08_012.jpg,manzana,manzana,aumentada,train,conservar,5
+298,manzana_fresca_C_2026-11-08_013.jpg,manzana,manzana,aumentada,train,conservar,5
+299,manzana_fresca_C_2026-11-08_014.jpg,manzana,manzana,aumentada,train,conservar,4
+300,manzana_fresca_C_2026-11-08_015.jpg,manzana,manzana,aumentada,train,conservar,1
